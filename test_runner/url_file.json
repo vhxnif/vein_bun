@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://bun.sh/docs/test.md",
+    "file": "docs_test.md"
+  },
+  {
+    "url": "https://bun.sh/docs/test/writing-tests.md",
+    "file": "docs_test_writing_tests.md"
+  },
+  {
+    "url": "https://bun.sh/docs/test/configuration.md",
+    "file": "docs_test_configuration.md"
+  },
+  {
+    "url": "https://bun.sh/docs/test/runtime-behavior.md",
+    "file": "docs_test_runtime_behavior.md"
+  },
+  {
+    "url": "https://bun.sh/docs/test/discovery.md",
+    "file": "docs_test_discovery.md"
+  },
+  {
+    "url": "https://bun.sh/docs/test/lifecycle.md",
+    "file": "docs_test_lifecycle.md"
+  },
+  {
+    "url": "https://bun.sh/docs/test/mocks.md",
+    "file": "docs_test_mocks.md"
+  },
+  {
+    "url": "https://bun.sh/docs/test/snapshots.md",
+    "file": "docs_test_snapshots.md"
+  },
+  {
+    "url": "https://bun.sh/docs/test/dates-times.md",
+    "file": "docs_test_dates_times.md"
+  },
+  {
+    "url": "https://bun.sh/docs/test/dom.md",
+    "file": "docs_test_dom.md"
+  },
+  {
+    "url": "https://bun.sh/docs/test/code-coverage.md",
+    "file": "docs_test_code_coverage.md"
+  },
+  {
+    "url": "https://bun.sh/docs/test/reporters.md",
+    "file": "docs_test_reporters.md"
+  }
+]

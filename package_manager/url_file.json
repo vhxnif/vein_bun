@@ -1,0 +1,102 @@
+[
+  {
+    "url": "https://bun.sh/docs/pm/cli/install.md",
+    "file": "docs_pm_cli_install.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/cli/add.md",
+    "file": "docs_pm_cli_add.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/cli/remove.md",
+    "file": "docs_pm_cli_remove.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/cli/update.md",
+    "file": "docs_pm_cli_update.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/bunx.md",
+    "file": "docs_pm_bunx.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/cli/publish.md",
+    "file": "docs_pm_cli_publish.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/cli/outdated.md",
+    "file": "docs_pm_cli_outdated.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/cli/why.md",
+    "file": "docs_pm_cli_why.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/cli/audit.md",
+    "file": "docs_pm_cli_audit.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/cli/info.md",
+    "file": "docs_pm_cli_info.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/workspaces.md",
+    "file": "docs_pm_workspaces.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/catalogs.md",
+    "file": "docs_pm_catalogs.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/cli/link.md",
+    "file": "docs_pm_cli_link.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/cli/pm.md",
+    "file": "docs_pm_cli_pm.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/cli/patch.md",
+    "file": "docs_pm_cli_patch.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/filter.md",
+    "file": "docs_pm_filter.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/global-cache.md",
+    "file": "docs_pm_global_cache.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/global-store.md",
+    "file": "docs_pm_global_store.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/isolated-installs.md",
+    "file": "docs_pm_isolated_installs.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/lockfile.md",
+    "file": "docs_pm_lockfile.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/lifecycle.md",
+    "file": "docs_pm_lifecycle.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/scopes-registries.md",
+    "file": "docs_pm_scopes_registries.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/overrides.md",
+    "file": "docs_pm_overrides.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/security-scanner-api.md",
+    "file": "docs_pm_security_scanner_api.md"
+  },
+  {
+    "url": "https://bun.sh/docs/pm/npmrc.md",
+    "file": "docs_pm_npmrc.md"
+  }
+]

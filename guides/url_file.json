@@ -1,0 +1,858 @@
+[
+  {
+    "url": "https://bun.sh/docs/guides.md",
+    "file": "docs_guides.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/deployment/vercel.md",
+    "file": "docs_guides_deployment_vercel.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/deployment/railway.md",
+    "file": "docs_guides_deployment_railway.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/deployment/render.md",
+    "file": "docs_guides_deployment_render.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/deployment/aws-lambda.md",
+    "file": "docs_guides_deployment_aws_lambda.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/deployment/digital-ocean.md",
+    "file": "docs_guides_deployment_digital_ocean.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/deployment/google-cloud-run.md",
+    "file": "docs_guides_deployment_google_cloud_run.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/typescript.md",
+    "file": "docs_guides_runtime_typescript.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/tsconfig-paths.md",
+    "file": "docs_guides_runtime_tsconfig_paths.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/vscode-debugger.md",
+    "file": "docs_guides_runtime_vscode_debugger.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/web-debugger.md",
+    "file": "docs_guides_runtime_web_debugger.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/heap-snapshot.md",
+    "file": "docs_guides_runtime_heap_snapshot.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/build-time-constants.md",
+    "file": "docs_guides_runtime_build_time_constants.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/define-constant.md",
+    "file": "docs_guides_runtime_define_constant.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/cicd.md",
+    "file": "docs_guides_runtime_cicd.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/codesign-macos-executable.md",
+    "file": "docs_guides_runtime_codesign_macos_executable.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/upgrade.md",
+    "file": "docs_guides_util_upgrade.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/detect-bun.md",
+    "file": "docs_guides_util_detect_bun.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/version.md",
+    "file": "docs_guides_util_version.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/hash-a-password.md",
+    "file": "docs_guides_util_hash_a_password.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/javascript-uuid.md",
+    "file": "docs_guides_util_javascript_uuid.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/base64.md",
+    "file": "docs_guides_util_base64.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/gzip.md",
+    "file": "docs_guides_util_gzip.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/deflate.md",
+    "file": "docs_guides_util_deflate.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/escape-html.md",
+    "file": "docs_guides_util_escape_html.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/deep-equals.md",
+    "file": "docs_guides_util_deep_equals.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/sleep.md",
+    "file": "docs_guides_util_sleep.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/file-url-to-path.md",
+    "file": "docs_guides_util_file_url_to_path.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/path-to-file-url.md",
+    "file": "docs_guides_util_path_to_file_url.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/which-path-to-executable-bin.md",
+    "file": "docs_guides_util_which_path_to_executable_bin.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/import-meta-dir.md",
+    "file": "docs_guides_util_import_meta_dir.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/import-meta-file.md",
+    "file": "docs_guides_util_import_meta_file.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/import-meta-path.md",
+    "file": "docs_guides_util_import_meta_path.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/entrypoint.md",
+    "file": "docs_guides_util_entrypoint.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/main.md",
+    "file": "docs_guides_util_main.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/astro.md",
+    "file": "docs_guides_ecosystem_astro.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/discordjs.md",
+    "file": "docs_guides_ecosystem_discordjs.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/docker.md",
+    "file": "docs_guides_ecosystem_docker.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/drizzle.md",
+    "file": "docs_guides_ecosystem_drizzle.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/gel.md",
+    "file": "docs_guides_ecosystem_gel.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/elysia.md",
+    "file": "docs_guides_ecosystem_elysia.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/express.md",
+    "file": "docs_guides_ecosystem_express.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/hono.md",
+    "file": "docs_guides_ecosystem_hono.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/mongoose.md",
+    "file": "docs_guides_ecosystem_mongoose.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/neon-drizzle.md",
+    "file": "docs_guides_ecosystem_neon_drizzle.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/neon-serverless-postgres.md",
+    "file": "docs_guides_ecosystem_neon_serverless_postgres.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/nextjs.md",
+    "file": "docs_guides_ecosystem_nextjs.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/nuxt.md",
+    "file": "docs_guides_ecosystem_nuxt.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/pm2.md",
+    "file": "docs_guides_ecosystem_pm2.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/prisma.md",
+    "file": "docs_guides_ecosystem_prisma.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/prisma-postgres.md",
+    "file": "docs_guides_ecosystem_prisma_postgres.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/qwik.md",
+    "file": "docs_guides_ecosystem_qwik.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/react.md",
+    "file": "docs_guides_ecosystem_react.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/remix.md",
+    "file": "docs_guides_ecosystem_remix.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/tanstack-start.md",
+    "file": "docs_guides_ecosystem_tanstack_start.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/sentry.md",
+    "file": "docs_guides_ecosystem_sentry.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/solidstart.md",
+    "file": "docs_guides_ecosystem_solidstart.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/ssr-react.md",
+    "file": "docs_guides_ecosystem_ssr_react.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/stric.md",
+    "file": "docs_guides_ecosystem_stric.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/sveltekit.md",
+    "file": "docs_guides_ecosystem_sveltekit.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/systemd.md",
+    "file": "docs_guides_ecosystem_systemd.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/vite.md",
+    "file": "docs_guides_ecosystem_vite.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/ecosystem/upstash.md",
+    "file": "docs_guides_ecosystem_upstash.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/http/server.md",
+    "file": "docs_guides_http_server.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/http/simple.md",
+    "file": "docs_guides_http_simple.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/http/fetch.md",
+    "file": "docs_guides_http_fetch.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/http/hot.md",
+    "file": "docs_guides_http_hot.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/http/cluster.md",
+    "file": "docs_guides_http_cluster.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/http/tls.md",
+    "file": "docs_guides_http_tls.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/http/proxy.md",
+    "file": "docs_guides_http_proxy.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/http/stream-file.md",
+    "file": "docs_guides_http_stream_file.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/http/file-uploads.md",
+    "file": "docs_guides_http_file_uploads.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/http/fetch-unix.md",
+    "file": "docs_guides_http_fetch_unix.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/http/stream-iterator.md",
+    "file": "docs_guides_http_stream_iterator.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/http/sse.md",
+    "file": "docs_guides_http_sse.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/http/stream-node-streams-in-bun.md",
+    "file": "docs_guides_http_stream_node_streams_in_bun.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/websocket/simple.md",
+    "file": "docs_guides_websocket_simple.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/websocket/pubsub.md",
+    "file": "docs_guides_websocket_pubsub.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/websocket/context.md",
+    "file": "docs_guides_websocket_context.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/websocket/compression.md",
+    "file": "docs_guides_websocket_compression.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/process/spawn.md",
+    "file": "docs_guides_process_spawn.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/process/spawn-stdout.md",
+    "file": "docs_guides_process_spawn_stdout.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/process/spawn-stderr.md",
+    "file": "docs_guides_process_spawn_stderr.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/process/argv.md",
+    "file": "docs_guides_process_argv.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/process/stdin.md",
+    "file": "docs_guides_process_stdin.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/process/ipc.md",
+    "file": "docs_guides_process_ipc.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/process/ctrl-c.md",
+    "file": "docs_guides_process_ctrl_c.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/process/os-signals.md",
+    "file": "docs_guides_process_os_signals.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/process/nanoseconds.md",
+    "file": "docs_guides_process_nanoseconds.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/shell.md",
+    "file": "docs_guides_runtime_shell.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/timezone.md",
+    "file": "docs_guides_runtime_timezone.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/set-env.md",
+    "file": "docs_guides_runtime_set_env.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/read-env.md",
+    "file": "docs_guides_runtime_read_env.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/install/add.md",
+    "file": "docs_guides_install_add.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/install/add-dev.md",
+    "file": "docs_guides_install_add_dev.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/install/add-optional.md",
+    "file": "docs_guides_install_add_optional.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/install/add-peer.md",
+    "file": "docs_guides_install_add_peer.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/install/add-git.md",
+    "file": "docs_guides_install_add_git.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/install/add-tarball.md",
+    "file": "docs_guides_install_add_tarball.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/install/npm-alias.md",
+    "file": "docs_guides_install_npm_alias.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/install/workspaces.md",
+    "file": "docs_guides_install_workspaces.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/install/custom-registry.md",
+    "file": "docs_guides_install_custom_registry.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/install/registry-scope.md",
+    "file": "docs_guides_install_registry_scope.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/install/azure-artifacts.md",
+    "file": "docs_guides_install_azure_artifacts.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/install/jfrog-artifactory.md",
+    "file": "docs_guides_install_jfrog_artifactory.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/install/trusted.md",
+    "file": "docs_guides_install_trusted.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/install/yarnlock.md",
+    "file": "docs_guides_install_yarnlock.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/install/from-npm-install-to-bun-install.md",
+    "file": "docs_guides_install_from_npm_install_to_bun_install.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/install/git-diff-bun-lockfile.md",
+    "file": "docs_guides_install_git_diff_bun_lockfile.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/install/cicd.md",
+    "file": "docs_guides_install_cicd.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/test/run-tests.md",
+    "file": "docs_guides_test_run_tests.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/test/watch-mode.md",
+    "file": "docs_guides_test_watch_mode.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/test/migrate-from-jest.md",
+    "file": "docs_guides_test_migrate_from_jest.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/test/mock-functions.md",
+    "file": "docs_guides_test_mock_functions.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/test/spy-on.md",
+    "file": "docs_guides_test_spy_on.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/test/mock-clock.md",
+    "file": "docs_guides_test_mock_clock.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/test/snapshot.md",
+    "file": "docs_guides_test_snapshot.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/test/update-snapshots.md",
+    "file": "docs_guides_test_update_snapshots.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/test/coverage.md",
+    "file": "docs_guides_test_coverage.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/test/coverage-threshold.md",
+    "file": "docs_guides_test_coverage_threshold.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/test/concurrent-test-glob.md",
+    "file": "docs_guides_test_concurrent_test_glob.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/test/skip-tests.md",
+    "file": "docs_guides_test_skip_tests.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/test/todo-tests.md",
+    "file": "docs_guides_test_todo_tests.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/test/timeout.md",
+    "file": "docs_guides_test_timeout.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/test/bail.md",
+    "file": "docs_guides_test_bail.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/test/rerun-each.md",
+    "file": "docs_guides_test_rerun_each.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/test/testing-library.md",
+    "file": "docs_guides_test_testing_library.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/test/happy-dom.md",
+    "file": "docs_guides_test_happy_dom.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/test/svelte-test.md",
+    "file": "docs_guides_test_svelte_test.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/vscode-debugger.md",
+    "file": "docs_guides_runtime_vscode_debugger.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/web-debugger.md",
+    "file": "docs_guides_runtime_web_debugger.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/heap-snapshot.md",
+    "file": "docs_guides_runtime_heap_snapshot.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/build-time-constants.md",
+    "file": "docs_guides_runtime_build_time_constants.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/define-constant.md",
+    "file": "docs_guides_runtime_define_constant.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/cicd.md",
+    "file": "docs_guides_runtime_cicd.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/codesign-macos-executable.md",
+    "file": "docs_guides_runtime_codesign_macos_executable.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/import-json.md",
+    "file": "docs_guides_runtime_import_json.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/import-toml.md",
+    "file": "docs_guides_runtime_import_toml.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/import-yaml.md",
+    "file": "docs_guides_runtime_import_yaml.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/import-json5.md",
+    "file": "docs_guides_runtime_import_json5.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/import-html.md",
+    "file": "docs_guides_runtime_import_html.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/import-meta-dir.md",
+    "file": "docs_guides_util_import_meta_dir.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/import-meta-file.md",
+    "file": "docs_guides_util_import_meta_file.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/import-meta-path.md",
+    "file": "docs_guides_util_import_meta_path.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/entrypoint.md",
+    "file": "docs_guides_util_entrypoint.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/main.md",
+    "file": "docs_guides_util_main.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/read-file/string.md",
+    "file": "docs_guides_read_file_string.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/read-file/buffer.md",
+    "file": "docs_guides_read_file_buffer.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/read-file/uint8array.md",
+    "file": "docs_guides_read_file_uint8array.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/read-file/arraybuffer.md",
+    "file": "docs_guides_read_file_arraybuffer.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/read-file/json.md",
+    "file": "docs_guides_read_file_json.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/read-file/mime.md",
+    "file": "docs_guides_read_file_mime.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/read-file/exists.md",
+    "file": "docs_guides_read_file_exists.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/read-file/watch.md",
+    "file": "docs_guides_read_file_watch.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/read-file/stream.md",
+    "file": "docs_guides_read_file_stream.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/write-file/basic.md",
+    "file": "docs_guides_write_file_basic.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/write-file/blob.md",
+    "file": "docs_guides_write_file_blob.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/write-file/response.md",
+    "file": "docs_guides_write_file_response.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/write-file/append.md",
+    "file": "docs_guides_write_file_append.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/write-file/filesink.md",
+    "file": "docs_guides_write_file_filesink.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/write-file/stream.md",
+    "file": "docs_guides_write_file_stream.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/write-file/stdout.md",
+    "file": "docs_guides_write_file_stdout.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/write-file/cat.md",
+    "file": "docs_guides_write_file_cat.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/write-file/file-cp.md",
+    "file": "docs_guides_write_file_file_cp.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/write-file/unlink.md",
+    "file": "docs_guides_write_file_unlink.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/delete-file.md",
+    "file": "docs_guides_runtime_delete_file.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/runtime/delete-directory.md",
+    "file": "docs_guides_runtime_delete_directory.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/hash-a-password.md",
+    "file": "docs_guides_util_hash_a_password.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/javascript-uuid.md",
+    "file": "docs_guides_util_javascript_uuid.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/base64.md",
+    "file": "docs_guides_util_base64.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/gzip.md",
+    "file": "docs_guides_util_gzip.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/deflate.md",
+    "file": "docs_guides_util_deflate.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/escape-html.md",
+    "file": "docs_guides_util_escape_html.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/deep-equals.md",
+    "file": "docs_guides_util_deep_equals.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/sleep.md",
+    "file": "docs_guides_util_sleep.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/file-url-to-path.md",
+    "file": "docs_guides_util_file_url_to_path.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/path-to-file-url.md",
+    "file": "docs_guides_util_path_to_file_url.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/util/which-path-to-executable-bin.md",
+    "file": "docs_guides_util_which_path_to_executable_bin.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/html-rewriter/extract-links.md",
+    "file": "docs_guides_html_rewriter_extract_links.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/html-rewriter/extract-social-meta.md",
+    "file": "docs_guides_html_rewriter_extract_social_meta.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/arraybuffer-to-string.md",
+    "file": "docs_guides_binary_arraybuffer_to_string.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/arraybuffer-to-buffer.md",
+    "file": "docs_guides_binary_arraybuffer_to_buffer.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/arraybuffer-to-blob.md",
+    "file": "docs_guides_binary_arraybuffer_to_blob.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/arraybuffer-to-array.md",
+    "file": "docs_guides_binary_arraybuffer_to_array.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/arraybuffer-to-typedarray.md",
+    "file": "docs_guides_binary_arraybuffer_to_typedarray.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/buffer-to-string.md",
+    "file": "docs_guides_binary_buffer_to_string.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/buffer-to-arraybuffer.md",
+    "file": "docs_guides_binary_buffer_to_arraybuffer.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/buffer-to-blob.md",
+    "file": "docs_guides_binary_buffer_to_blob.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/buffer-to-typedarray.md",
+    "file": "docs_guides_binary_buffer_to_typedarray.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/buffer-to-readablestream.md",
+    "file": "docs_guides_binary_buffer_to_readablestream.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/blob-to-string.md",
+    "file": "docs_guides_binary_blob_to_string.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/blob-to-arraybuffer.md",
+    "file": "docs_guides_binary_blob_to_arraybuffer.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/blob-to-typedarray.md",
+    "file": "docs_guides_binary_blob_to_typedarray.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/blob-to-dataview.md",
+    "file": "docs_guides_binary_blob_to_dataview.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/blob-to-stream.md",
+    "file": "docs_guides_binary_blob_to_stream.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/typedarray-to-string.md",
+    "file": "docs_guides_binary_typedarray_to_string.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/typedarray-to-arraybuffer.md",
+    "file": "docs_guides_binary_typedarray_to_arraybuffer.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/typedarray-to-buffer.md",
+    "file": "docs_guides_binary_typedarray_to_buffer.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/typedarray-to-blob.md",
+    "file": "docs_guides_binary_typedarray_to_blob.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/typedarray-to-dataview.md",
+    "file": "docs_guides_binary_typedarray_to_dataview.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/typedarray-to-readablestream.md",
+    "file": "docs_guides_binary_typedarray_to_readablestream.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/binary/dataview-to-string.md",
+    "file": "docs_guides_binary_dataview_to_string.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/streams/to-string.md",
+    "file": "docs_guides_streams_to_string.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/streams/to-json.md",
+    "file": "docs_guides_streams_to_json.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/streams/to-blob.md",
+    "file": "docs_guides_streams_to_blob.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/streams/to-buffer.md",
+    "file": "docs_guides_streams_to_buffer.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/streams/to-arraybuffer.md",
+    "file": "docs_guides_streams_to_arraybuffer.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/streams/to-typedarray.md",
+    "file": "docs_guides_streams_to_typedarray.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/streams/to-array.md",
+    "file": "docs_guides_streams_to_array.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/streams/node-readable-to-string.md",
+    "file": "docs_guides_streams_node_readable_to_string.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/streams/node-readable-to-json.md",
+    "file": "docs_guides_streams_node_readable_to_json.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/streams/node-readable-to-blob.md",
+    "file": "docs_guides_streams_node_readable_to_blob.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/streams/node-readable-to-uint8array.md",
+    "file": "docs_guides_streams_node_readable_to_uint8array.md"
+  },
+  {
+    "url": "https://bun.sh/docs/guides/streams/node-readable-to-arraybuffer.md",
+    "file": "docs_guides_streams_node_readable_to_arraybuffer.md"
+  }
+]

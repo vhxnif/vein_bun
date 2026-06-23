@@ -1,0 +1,54 @@
+[
+  {
+    "url": "https://bun.sh/docs/bundler.md",
+    "file": "docs_bundler.md"
+  },
+  {
+    "url": "https://bun.sh/docs/bundler/fullstack.md",
+    "file": "docs_bundler_fullstack.md"
+  },
+  {
+    "url": "https://bun.sh/docs/bundler/hot-reloading.md",
+    "file": "docs_bundler_hot_reloading.md"
+  },
+  {
+    "url": "https://bun.sh/docs/bundler/html-static.md",
+    "file": "docs_bundler_html_static.md"
+  },
+  {
+    "url": "https://bun.sh/docs/bundler/standalone-html.md",
+    "file": "docs_bundler_standalone_html.md"
+  },
+  {
+    "url": "https://bun.sh/docs/bundler/css.md",
+    "file": "docs_bundler_css.md"
+  },
+  {
+    "url": "https://bun.sh/docs/bundler/loaders.md",
+    "file": "docs_bundler_loaders.md"
+  },
+  {
+    "url": "https://bun.sh/docs/bundler/executables.md",
+    "file": "docs_bundler_executables.md"
+  },
+  {
+    "url": "https://bun.sh/docs/bundler/plugins.md",
+    "file": "docs_bundler_plugins.md"
+  },
+  {
+    "url": "https://bun.sh/docs/bundler/macros.md",
+    "file": "docs_bundler_macros.md"
+  },
+  {
+    "url": "https://bun.sh/docs/bundler/bytecode.md",
+    "file": "docs_bundler_bytecode.md"
+  },
+  {
+    "url": "https://bun.sh/docs/bundler/minifier.md",
+    "file": "docs_bundler_minifier.md"
+  },
+  {
+    "url": "https://bun.sh/docs/bundler/esbuild.md",
+    "file": "docs_bundler_esbuild.md"
+  }
+]
